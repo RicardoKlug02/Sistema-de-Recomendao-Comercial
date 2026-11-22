@@ -1,6 +1,6 @@
 # Reimportação e sincronização mensal
 
-A importação aceita somente a sincronização de um mês encerrado. Exige o mês explícito e arquivos com todas as vendas desse mês, de todos os vendedores e fábricas. Remove pedidos daquele mês que não constam nos cabeçalhos e substitui os itens dos pedidos informados, inclusive quando a lista ficou vazia. Não remove cadastros de clientes, produtos ou fábricas.
+A importação aceita a sincronização de meses anteriores e do mês corrente. Exige o mês explícito e arquivos com todas as vendas desse mês, de todos os vendedores e fábricas. No mês corrente, a exportação deve abranger todas as vendas registradas até a data da exportação. Remove pedidos daquele mês que não constam nos cabeçalhos e substitui os itens dos pedidos informados, inclusive quando a lista ficou vazia. Não remove cadastros de clientes, produtos ou fábricas.
 
 O mês é determinado pela data de emissão do pedido. Não se deve escolher a sincronização para relatórios filtrados por vendedor, fábrica ou cliente. O sistema não consegue comprovar, apenas pelos registros, que o arquivo está completo: essa confirmação é responsabilidade de quem importa.
 
